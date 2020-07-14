@@ -1,4 +1,4 @@
-This is a experimental trial of crypto-publishing concept. 
+This is an experimental trial of crypto-publishing concept. 
 
 All meaning documents will be signed and encrypted before put to the public. 
 
